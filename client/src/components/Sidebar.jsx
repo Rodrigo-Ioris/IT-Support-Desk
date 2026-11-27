@@ -25,6 +25,16 @@ function Sidebar({ onNavigate }) {
           </li>
         </ul>
       </nav>
+
+      <div className="sidebar-contact">
+        <h3>IT Support</h3>
+        <p>020 0000 0000</p>
+
+        <a href="tel:020 0000 0000">
+          Call Support
+        </a>
+      </div>
+
     </aside>
   );
 }
