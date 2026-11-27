@@ -14,6 +14,20 @@ The project is a simple IT Support Desk application that allows users to create 
 - View ticket statistics on the dashboard.
 - Responsive layout for desktop, tablet and mobile.
 
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.jpeg)
+
+### All Tickets
+![All Tickets](screenshots/all-tickets.jpeg)
+
+### New Ticket
+![New Ticket](screenshots/new-ticket.jpeg)
+
+### Mobile View
+![Mobile View](screenshots/mobile-view.jpeg)
+
 ## Technologies Used
 
 - React
