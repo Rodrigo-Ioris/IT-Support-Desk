@@ -44,8 +44,17 @@ The project is a simple IT Support Desk application that allows users to create 
 IT-Support-Desk/
 │
 ├── client/
+│
 ├── server/
-└── .gitignore
+│
+├── screenshots/
+│   ├── dashboard.jpeg
+│   ├── all-tickets.jpeg
+│   ├── new-ticket.jpeg
+│   └── mobile-view.jpeg
+│
+├── .gitignore
+└── README.md
 ```
 
 ## How to Run the Project
