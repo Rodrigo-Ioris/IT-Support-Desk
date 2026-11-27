@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Laptop not starting",
+    "category": "Hardware",
+    "description": "Laptop does not turn on",
+    "requester": "John",
+    "status": "Resolved"
+  },
+  {
+    "id": 2,
+    "title": "Software installation",
+    "category": "Software",
+    "description": "Need software installation",
+    "requester": "Mary",
+    "status": "Resolved"
+  },
+  {
+    "id": 3,
+    "title": "Internet connection",
+    "category": "Network",
+    "description": "Internet is not working",
+    "requester": "David",
+    "status": "Resolved"
+  },
+  {
+    "title": "Computer not working",
+    "category": "Hardware",
+    "description": "Computer does not turn on",
+    "requester": "Rodrigo",
+    "id": 4,
+    "status": "Open"
+  }
+]
